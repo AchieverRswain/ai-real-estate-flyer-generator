@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Flyer Generator</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<h1>Real Estate Flyer Generator</h1>
+
+<form id="flyerForm">
+
+  <input name="headline" placeholder="Headline" required>
+  <input name="property_type" placeholder="Property Type" required>
+  <input name="location" placeholder="Location" required>
+  <input name="features" placeholder="Features (comma separated)" required>
+  <input name="price" placeholder="Price" required>
+  <input name="phone" placeholder="Phone" required>
+
+  <!-- AI TEXT -->
+  <label style="grid-column: span 2; font-weight: 500;">
+    <input type="checkbox" name="use_ai" value="true">
+    Enhance text with AI
+  </label>
+
+  <!-- AI IMAGE -->
+  <label style="grid-column: span 2; font-weight: 500;">
+    <input type="checkbox" name="use_ai_image" value="true">
+    Generate image with AI
+  </label>
+
+  <select name="aspect_ratio">
+    <option value="9:16">9:16</option>
+    <option value="1:1">1:1</option>
+    <option value="16:9">16:9</option>
+  </select>
+
+  <!-- TEMPLATE SELECTION -->
+  <div class="template-section">
+    <label class="section-label">Select Templates</label>
+
+    <div class="checkbox-group">
+      <label>
+        <input type="checkbox" name="templates[]" value="classic" checked>
+        Classic
+      </label>
+
+      <label>
+        <input type="checkbox" name="templates[]" value="modern" checked>
+        Modern
+      </label>
+
+      <label>
+        <input type="checkbox" name="templates[]" value="premium" checked>
+        Premium
+      </label>
+    </div>
+  </div>
+
+  <!-- IMAGE UPLOAD -->
+  <input type="file" name="image" accept="image/*" required>
+
+  <button type="submit">Generate Flyers</button>
+</form>
+
+<div id="results"></div>
+
+<script src="/static/app.js"></script>
+</body>
+</html>
