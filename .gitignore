@@ -1,17 +1,15 @@
 # Python
 __pycache__/
 *.pyc
-*.pyo
-*.pyd
-
-# Virtual env
-venv/
 .env
 
-# Local outputs
+# Generated content
 output/
 uploads/
 ai_images/
 
-# Secrets
-.env
+# Archives
+*.zip
+
+# OS
+.DS_Store
