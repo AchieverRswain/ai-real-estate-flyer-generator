@@ -1,15 +1,9 @@
-# Python
-__pycache__/
-*.pyc
-.env
+# Assets (do not commit)
+assets/backgrounds/
+assets/logos/
 
-# Generated content
+# Generated files
 output/
 uploads/
-ai_images/
-
-# Archives
-*.zip
-
-# OS
-.DS_Store
+__pycache__/
+.env
